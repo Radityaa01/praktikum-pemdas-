@@ -1,0 +1,20 @@
+import java.util.Scanner;
+
+public class laprak {
+  public static void main(String[] args) {
+    int operatorawal, operatorakhir;
+    Scanner input = new Scanner (System.in);
+    System.out.println("Masukan Operator Pertama");
+    operatorawal = input.nextInt();
+    System.out.println("Masukan Operator Kedua");
+    operatorakhir = input.nextInt();
+    int penambahan = operatorawal + operatorakhir;
+    int pengurangan = operatorawal - operatorakhir;
+    int perkalian = operatorawal * operatorakhir;
+    double pembagian = (double) operatorawal / operatorakhir;
+    System.out.println("Hasil Penjumlahan : " + penambahan);
+    System.out.println("Hasil Pengurangan : " + pengurangan);
+    System.out.println("Hasil Perkalian   : " + perkalian);
+    System.out.printf("Hasil Pembagian   : %.1f", pembagian);
+  }
+}
